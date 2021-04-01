@@ -1,4 +1,4 @@
-# Install modHarbour
+# How to install step by step modharbour
 
 <br>Copy the dll files from the bin folder to the apache\bin folder
 <br>Copy \harbour\mod_harbour.so to apache\modules\mod_harbour.so
