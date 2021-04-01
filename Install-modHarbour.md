@@ -7,7 +7,7 @@
 Edit apache\conf\httpd.conf and write this lines
 
 >LoadModule harbour_module modules/mod_harbour.so
-><br>SetEnv LIBHARBOUR "c:\xampp\htdocs\libharbour.dll"
+><br>SetEnv LIBHARBOUR "<dir_apache>\htdocs\libharbour.dll"
 
 ><FilesMatch "\.(prg|hrb)$">
 ><br>&nbsp;&nbsp;&nbsp;&nbsp;SetHandler harbour
